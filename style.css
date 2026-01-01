@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+}
+
+.navbar {
+    background-color: #131921;
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+}
+
+.search-box {
+    width: 400px;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.product-card {
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.price {
+    color: #b12704;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
